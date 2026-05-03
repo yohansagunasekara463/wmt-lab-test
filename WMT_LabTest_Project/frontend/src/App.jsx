@@ -3,6 +3,7 @@ import Navbar from "./components/Navbar.jsx";
 import HomePage from "./pages/HomePage.jsx";
 import AddItemPage from "./pages/AddItemPage.jsx";
 import EditItemPage from "./pages/EditItemPage.jsx";
+const API_URL = import.meta.env.VITE_API_URL || "http://wmt-lab-test-production-2e07.up.railway.app/api";
 
 function App() {
   return (
